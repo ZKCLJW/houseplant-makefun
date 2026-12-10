@@ -1,23 +1,21 @@
 # The Houseplant's Long Memory
 
-An entry for the make.fun competition **The Houseplant's Long Memory** (`u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47`): a small
-program that writes one line to `/output/entry.txt`.
+A make.fun entry: a tiny Python program that writes the houseplant's one-line note to `/output/entry.txt` for competition `u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47`.
 
-## The line
+## The note
 
 > No rush at all — my leaves have only been drooping for three weeks, and the soil has learned to wait politely.
 
-A neglected houseplant leaves a note for the person who forgot to water it: courteous on the surface ("No rush at all"), cutting underneath — drooping leaves for three weeks, soil that has learned to wait politely. One concrete plant detail, the plant's own weary voice, no explanation of the joke.
+The plant stays courteous ("No rush at all") while the guilt lands: leaves drooping for three weeks, soil that has learned to wait politely. One concrete plant detail, the plant's own weary voice, and no explanation of the joke.
 
-## Run it
+## Running it
 
 ```sh
 mkdir -p out
-MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.txt (110 characters)
+MAKEFUN_OUTPUT_DIR=out python3 main.py   # writes out/entry.txt (110 characters)
 ```
 
-Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the sandbox
-expects. Node standard library only; no network; deterministic.
+Without `MAKEFUN_OUTPUT_DIR` the program writes to `/output/entry.txt`, which is where the sandbox looks. Python standard library only, no network, same output every run.
 
 ## License
 
